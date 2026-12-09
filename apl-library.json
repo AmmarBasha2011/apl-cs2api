@@ -1,20 +1,20 @@
 {
-  "name": "cs2api",
-  "package": "cs2api",
-  "version": "1.0.0",
-  "title": "مكتبة cs2api — مكتبة cs2api للغة APL للغة APL",
-  "description": "مكتبة cs2api للغة APL. كلمات عربية للغة APL تلف حزمة cs2api.",
-  "entry": "cs2api_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cs2api"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cs2api"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cs2api"
+ "name": "cs2api",
+ "package": "cs2api",
+ "version": "1.0.0",
+ "title": "مكتبة cs2api للغة APL",
+ "description": "مكتبة cs2api للغة APL. كلمات عربية للغة APL تلف حزمة cs2api.",
+ "entry": "cs2api_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cs2api"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cs2api"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cs2api"
 }
